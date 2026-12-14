@@ -57,3 +57,5 @@ xl-meta
 # Graphify knowledge graph
 graphify-out/
 .graphifyignore
+.code-review-graph/
+*.log
