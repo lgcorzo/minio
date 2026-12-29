@@ -78,7 +78,7 @@ jobs:
             openid: "http://127.0.0.1:5556/dex"
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-go@v5
         with:
           go-version: ${{ matrix.go-version }}
@@ -139,7 +139,7 @@ jobs:
     name: Test IAM import in new cluster with missing entities
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-go@v5
         with:
           go-version: 1.26.x
@@ -152,7 +152,7 @@ jobs:
           sudo cp "${MC_BIN}" /tmp/mc
           cp "${MC_BIN}" ./mc
       - name: Checkout minio-iam-testing
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: minio/minio-iam-testing
           path: minio-iam-testing
@@ -163,7 +163,7 @@ jobs:
     name: Test IAM import in new cluster with opendid configurations
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-go@v5
         with:
           go-version: 1.26.x
@@ -176,7 +176,7 @@ jobs:
           sudo cp "${MC_BIN}" /tmp/mc
           cp "${MC_BIN}" ./mc
       - name: Checkout minio-iam-testing
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: minio/minio-iam-testing
           path: minio-iam-testing
