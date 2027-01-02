@@ -1,5 +1,5 @@
 # Stage 1: Build MinIO binary from source
-FROM golang:1.26-alpine AS builder
+FROM golang:1.27-alpine AS builder
 
 ARG TARGETARCH
 ARG RELEASE
@@ -31,7 +31,7 @@ RUN ARCH="${TARGETARCH:-amd64}" && \
     GOARCH="${ARCH}" go install github.com/lgcorzo/mc@master
 
 # Stage 2: Final runtime image (MicroK8s MinIO Operator & Tenant compatible)
-FROM alpine:3.21
+FROM alpine:3.25
 
 ARG RELEASE
 
